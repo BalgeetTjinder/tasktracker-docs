@@ -1,0 +1,28 @@
+site_name: Документация проекта "TaskTracker"
+site_description: Руководство пользователя и API для системы управления задачами.
+site_author: Ханов И.М.
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+
+repo_url: https://github.com/khanov-im/tasktracker-docs
+
+nav:
+  - Введение: index.md
+  - Руководство пользователя:
+    - Быстрый старт: user-guide/quick-start.md
+    - Работа с задачами: user-guide/tasks.md
+  - Справочник API:
+    - Обзор API: api/overview.md
+    - Эндпоинты задач: api/endpoints/tasks.md
+  - Для разработчиков:
+    - Установка для разработки: dev/setup.md
+
+markdown_extensions:
+  - admonition
+  - codehilite
+  - tables
